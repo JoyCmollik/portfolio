@@ -7,7 +7,7 @@
 # If the API is unreachable, the site falls back to the built-in seed content.
 [[redirects]]
   from = "/api/*"
-  to = "https://portfolio-phi-rouge-69.vercel.app/api/:splat"
+  to = "https://api.joycm.dev/api/:splat"
   status = 200
   force = true
 
